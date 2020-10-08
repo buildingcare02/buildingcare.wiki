@@ -1,0 +1,10 @@
+Nhà thông minh (tiếng Anh là “Smart Home”) hoặc [công nghệ nhà thông minh](https://buildingcare.biz/nha-thong-minh-smart-home-xu-huong-cua-tuong-lai/) là một ngôi nhà/căn hộ được trang bị hệ thống tự động tiên tiến dành cho điều khiển đèn chiếu sáng, nhiệt độ, truyền thông đa phương tiện, an ninh, rèm cửa, cửa và nhiều tính năng khác nhằm mục đích làm cho cuộc sống ngày càng tiện nghi, an toàn và góp phần sử dụng hợp lý các nguồn tài nguyên.
+
+Nhà thông minh sử dụng các thiết bị kết nối Internet để có thể quản lý và giám sát các thiết bị và hệ thống từ xa như ánh sáng và nhiệt độ.
+
+![nhà thông minh](https://cafefcdn.com/thumb_w/650/2019/2019-photo-1-15676488562301012587213-0-0-1000-1600-crop-1567649012326-637032776992031250.jpg)
+
+[thiết bị nhà thông minh smarthome](https://buildingcare.biz/smart-home/), còn được biết đến như Home Automation (tự động hóa ngôi nhà), cung cấp cho chủ nhà sự an toàn, thoải mái, tiện lợi và tiết kiệm năng lượng bằng cách cho phép họ kiểm soát các thiết bị thông minh bởi một ứng dụng smart home trên điện thoại smartphone hoặc các thiết bị kết nối mạng khác. Một phần của mạng lưới vạn vật kết nối (Internet of Things - IoT), các hệ thống và thiết bị nhà thông minh thường hoạt động cùng nhau, chia sẻ dữ liệu người dùng và tự động hóa các hành động dựa trên quyền ưu tiên của chủ nhà.
+
+Nguồn gốc nhà thông minh
+Với việc phát hành X10 năm 1975, một giao thức truyền thông cho Home Automation, nhà thông minh, khi đó chỉ là một giấc mơ viển vông trong serie phim hoạt hình “Gia đình nhà Jetsons” (The Jetsons) đã xuất hiện trong cuộc sống thực. X10 gửi tín hiệu 120 kHz (radio frequency - RF) của thông tin số lên hệ thống dây điện hiện tại trong nhà đến các đầu ra hoặc công tắc có thể lập trình được. Các tín hiệu này truyền tải lệnh đến các thiết bị tương ứng, kiểm soát cách thức và thời gian hoạt động của thiết bị. Ví dụ: một máy phát có thể gửi tín hiệu dọc theo dây điện trong nhà, yêu cầu bật thiết bị vào một thờ
